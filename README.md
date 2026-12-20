@@ -72,6 +72,7 @@ Lecture slides are available to registered students on Canvas or upon request.
 
 * [OpenBioML](https://www.openbioml.org/) - OpenBioML is a decentralized, collaborative research community founded on the belief that open source machine learning and open science can accelerate biotechnology.
 * [LeMaterial](https://lematerial.org/) – LeMaterial is an open-source collaborative project designed to simplify and accelerate materials research for scientists and ML practionners. By joining the slack and monthly community meetings, you are able to contribute to working groups for large language models, generative models and benchmarks in materials science.
+* [SPAGIR Lab](https://lab.spagir.com) – Free browser-based chemistry learning and simulation platform featuring 171 interactive lessons, a 2D/3D molecular constructor (RDKit MMFF94, HOMO/LUMO orbitals), a PHREEQC/UNIFAC reaction engine, multi-step AI retrosynthesis, and a 1.7M+ compound database.
 
 <a id="related"></a>
 ## Related Awesome Lists
